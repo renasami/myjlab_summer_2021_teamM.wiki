@@ -12,10 +12,13 @@
 - ```main```:本番環境にデプロイされるブランチ。 developからのPR(pull request)のみmerge。
 - ```develop```:開発用のメインブランチ。ここの上では編集しない。PR(pull request)を作成してください。
 mergeはPRのreviewerにassignされた人がコードレビューの後してしまっておk。わかんないことがあれば阿左見まで。
-- プルリクは原則15分以内には確認作業に移ってください。
+- ブランチは作業毎に変えてね。
+- PRは原則15分以内には確認作業に移ってください。
 - コンフリクトが発生した時(この人数なので稀だと思うけど)はPRを出した人がコンフリクトの解消をお願いします。
 - ブランチの名前は原則frontend/[作業内容] backend/[作業内容]とか。gitflow的には違いますが直感的にはこれがいいかな.
-   - ex) frontend/add-new-script backend/fix-transaction　
+   - ex) frontend/add-new-script ｜  backend/fix-transaction　
+
+### Source treeがおすすめ
 
 ### コードレビューに関して
 今回PR出された人は確認レベルのコードレビューでOKです。
